@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="806.4pt" height="489.6pt" viewBox="0 0 806.4 489.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 489.6 
+L 806.4 489.6 
+L 806.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 252 61.2 
+L 597.6 61.2 
+Q 604.8 61.2 604.8 68.4 
+L 604.8 302.4 
+Q 604.8 309.6 597.6 309.6 
+L 252 309.6 
+Q 244.8 309.6 244.8 302.4 
+L 244.8 68.4 
+Q 244.8 61.2 252 61.2 
+z
+" clip-path="url(#p49376240f2)" style="fill: #f5f5f1; stroke: #bdbdb2; stroke-width: 0.864; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 223.2 109.44 
+L 258.48 109.44 
+" clip-path="url(#p49376240f2)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 418.32 100.8 
+L 640.08 100.8 
+" clip-path="url(#p49376240f2)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 410.4 119.52 
+L 626.4 119.52 
+L 626.4 390.96 
+L 612.72 390.96 
+" clip-path="url(#p49376240f2)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 338.4 128.88 
+L 338.4 161.28 
+" clip-path="url(#p49376240f2)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 338.4 208.08 
+L 338.4 240.48 
+" clip-path="url(#p49376240f2)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 410.4 270.72 
+L 431.28 270.72 
+" clip-path="url(#p49376240f2)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 338.4 293.04 
+L 338.4 344.88 
+" clip-path="url(#p49376240f2)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 511.2 293.04 
+L 511.2 344.88 
+" clip-path="url(#p49376240f2)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 266.4 109.44 
+L 257.04 113.4 
+L 257.04 105.48 
+z
+" clip-path="url(#p49376240f2)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 648 100.8 
+L 638.64 104.76 
+L 638.64 96.84 
+z
+" clip-path="url(#p49376240f2)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 410.4 100.8 
+L 419.76 96.84 
+L 419.76 104.76 
+z
+" clip-path="url(#p49376240f2)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 604.8 390.96 
+L 614.16 387 
+L 614.16 394.92 
+z
+" clip-path="url(#p49376240f2)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 338.4 169.2 
+L 334.44 159.84 
+L 342.36 159.84 
+z
+" clip-path="url(#p49376240f2)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 338.4 248.4 
+L 334.44 239.04 
+L 342.36 239.04 
+z
+" clip-path="url(#p49376240f2)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 439.2 270.72 
+L 429.84 274.68 
+L 429.84 266.76 
+z
+" clip-path="url(#p49376240f2)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 338.4 352.8 
+L 334.44 343.44 
+L 342.36 343.44 
+z
+" clip-path="url(#p49376240f2)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 511.2 352.8 
+L 507.24 343.44 
+L 515.16 343.44 
+z
+" clip-path="url(#p49376240f2)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 25.92 71.28 
+L 218.88 71.28 
+Q 223.2 71.28 223.2 75.6 
+L 223.2 143.28 
+Q 223.2 147.6 218.88 147.6 
+L 25.92 147.6 
+Q 21.6 147.6 21.6 143.28 
+L 21.6 75.6 
+Q 21.6 71.28 25.92 71.28 
+z
+" clip-path="url(#p49376240f2)" style="fill: #ffffff; stroke: #7a7a7a; stroke-width: 0.864; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 270.72 90 
+L 406.08 90 
+Q 410.4 90 410.4 94.32 
+L 410.4 124.56 
+Q 410.4 128.88 406.08 128.88 
+L 270.72 128.88 
+Q 266.4 128.88 266.4 124.56 
+L 266.4 94.32 
+Q 266.4 90 270.72 90 
+z
+" clip-path="url(#p49376240f2)" style="fill: #e2effa; stroke: #2a6fb0; stroke-width: 1.08; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 270.72 169.2 
+L 406.08 169.2 
+Q 410.4 169.2 410.4 173.52 
+L 410.4 203.76 
+Q 410.4 208.08 406.08 208.08 
+L 270.72 208.08 
+Q 266.4 208.08 266.4 203.76 
+L 266.4 173.52 
+Q 266.4 169.2 270.72 169.2 
+z
+" clip-path="url(#p49376240f2)" style="fill: #e2effa; stroke: #2a6fb0; stroke-width: 1.08; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 270.72 248.4 
+L 406.08 248.4 
+Q 410.4 248.4 410.4 252.72 
+L 410.4 288.72 
+Q 410.4 293.04 406.08 293.04 
+L 270.72 293.04 
+Q 266.4 293.04 266.4 288.72 
+L 266.4 252.72 
+Q 266.4 248.4 270.72 248.4 
+z
+" clip-path="url(#p49376240f2)" style="fill: #e2effa; stroke: #2a6fb0; stroke-width: 1.08; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 443.52 248.4 
+L 578.88 248.4 
+Q 583.2 248.4 583.2 252.72 
+L 583.2 288.72 
+Q 583.2 293.04 578.88 293.04 
+L 443.52 293.04 
+Q 439.2 293.04 439.2 288.72 
+L 439.2 252.72 
+Q 439.2 248.4 443.52 248.4 
+z
+" clip-path="url(#p49376240f2)" style="fill: #e2effa; stroke: #2a6fb0; stroke-width: 1.08; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 652.32 90 
+L 780.48 90 
+Q 784.8 90 784.8 94.32 
+L 784.8 124.56 
+Q 784.8 128.88 780.48 128.88 
+L 652.32 128.88 
+Q 648 128.88 648 124.56 
+L 648 94.32 
+Q 648 90 652.32 90 
+z
+" clip-path="url(#p49376240f2)" style="fill: #fff1dc; stroke: #c26a00; stroke-width: 1.08; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 249.12 352.8 
+L 600.48 352.8 
+Q 604.8 352.8 604.8 357.12 
+L 604.8 424.8 
+Q 604.8 429.12 600.48 429.12 
+L 249.12 429.12 
+Q 244.8 429.12 244.8 424.8 
+L 244.8 357.12 
+Q 244.8 352.8 249.12 352.8 
+z
+" clip-path="url(#p49376240f2)" style="fill: #ffffff; stroke: #7a7a7a; stroke-width: 0.864; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 23.04 460.08 
+L 33.12 460.08 
+Q 34.56 460.08 34.56 461.52 
+L 34.56 468 
+Q 34.56 469.44 33.12 469.44 
+L 23.04 469.44 
+Q 21.6 469.44 21.6 468 
+L 21.6 461.52 
+Q 21.6 460.08 23.04 460.08 
+z
+" clip-path="url(#p49376240f2)" style="fill: #e2effa; stroke: #2a6fb0; stroke-width: 1.08; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 96.93 460.08 
+L 107.01 460.08 
+Q 108.45 460.08 108.45 461.52 
+L 108.45 468 
+Q 108.45 469.44 107.01 469.44 
+L 96.93 469.44 
+Q 95.49 469.44 95.49 468 
+L 95.49 461.52 
+Q 95.49 460.08 96.93 460.08 
+z
+" clip-path="url(#p49376240f2)" style="fill: #fff1dc; stroke: #c26a00; stroke-width: 1.08; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 166.14 460.08 
+L 176.22 460.08 
+Q 177.66 460.08 177.66 461.52 
+L 177.66 468 
+Q 177.66 469.44 176.22 469.44 
+L 166.14 469.44 
+Q 164.7 469.44 164.7 468 
+L 164.7 461.52 
+Q 164.7 460.08 166.14 460.08 
+z
+" clip-path="url(#p49376240f2)" style="fill: #ffffff; stroke: #7a7a7a; stroke-width: 0.864; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #1c1c1c; font: 700 13.68px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="14.4" y="21.6" transform="rotate(-0 14.4 21.6)">chimera at OPD, on the LNA 40 cm</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #444444; font: 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="14.4" y="37.44" transform="rotate(-0 14.4 37.44)">One process on one Linux computer. The vendor programs for mount and focuser run beside it.</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #1c1c1c; font: 700 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="122.4" y="90" transform="rotate(-0 122.4 90)">Weather stations, in order</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="122.4" y="101.52" transform="rotate(-0 122.4 101.52)">Station 0: OPD station</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="122.4" y="113.04" transform="rotate(-0 122.4 113.04)">humidity, wind, temperature</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="122.4" y="124.56" transform="rotate(-0 122.4 124.56)">Station 1: AAG Cloud Watcher</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="122.4" y="136.08" transform="rotate(-0 122.4 136.08)">transparency and rain</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #666666; font: 700 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="256.32" y="77.04" transform="rotate(-0 256.32 77.04)">ONE CHIMERA PROCESS UNDER SYSTEMD</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #1c1c1c; font: 700 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="338.4" y="107.28" transform="rotate(-0 338.4 107.28)">Supervisor</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="338.4" y="118.8" transform="rotate(-0 338.4 118.8)">14 checklist files</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #1c1c1c; font: 700 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="338.4" y="186.48" transform="rotate(-0 338.4 186.48)">RobObs</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="338.4" y="198" transform="rotate(-0 338.4 198)">10 projects</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #1c1c1c; font: 700 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="338.4" y="274.32" transform="rotate(-0 338.4 274.32)">Scheduler</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #1c1c1c; font: 700 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="511.2" y="262.8" transform="rotate(-0 511.2 262.8)">Controllers</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="511.2" y="274.32" transform="rotate(-0 511.2 274.32)">Autofocus, AutoSkyFlat,</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="511.2" y="285.84" transform="rotate(-0 511.2 285.84)">image transfer</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #1c1c1c; font: 700 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="716.4" y="107.28" transform="rotate(-0 716.4 107.28)">People</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="716.4" y="118.8" transform="rotate(-0 716.4 118.8)">by Telegram</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #1c1c1c; font: 700 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="424.8" y="371.52" transform="rotate(-0 424.8 371.52)">Hardware</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="424.8" y="383.04" transform="rotate(-0 424.8 383.04)">Paramount ME via TheSkyX</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="424.8" y="394.56" transform="rotate(-0 424.8 394.56)">Focuser, rotator and M1 fan via PWI4</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="424.8" y="406.08" transform="rotate(-0 424.8 406.08)">QHY600 and FLI filter wheel</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="424.8" y="417.6" transform="rotate(-0 424.8 417.6)">Dome on a serial line</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="633.6" y="230.4" transform="rotate(-0 633.6 230.4)">open, close,</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="633.6" y="241.2" transform="rotate(-0 633.6 241.2)">park</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="347.04" y="151.92" transform="rotate(-0 347.04 151.92)">start and stop</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="347.04" y="231.12" transform="rotate(-0 347.04 231.12)">next program</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="347.04" y="333.36" transform="rotate(-0 347.04 333.36)">point and expose</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="40.32" y="468" transform="rotate(-0 40.32 468)">chimera</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="114.21" y="468" transform="rotate(-0 114.21 468)">people</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="183.42" y="468" transform="rotate(-0 183.42 468)">weather stations and hardware</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p49376240f2">
+   <rect x="0" y="0" width="806.4" height="489.6"/>
+  </clipPath>
+ </defs>
+</svg>

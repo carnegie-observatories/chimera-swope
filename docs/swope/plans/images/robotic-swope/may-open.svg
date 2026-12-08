@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="806.4pt" height="568.8pt" viewBox="0 0 806.4 568.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 568.8 
+L 806.4 568.8 
+L 806.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 86.4 104.4 
+L 453.6 104.4 
+Q 460.8 104.4 460.8 111.6 
+L 460.8 216 
+Q 460.8 223.2 453.6 223.2 
+L 86.4 223.2 
+Q 79.2 223.2 79.2 216 
+L 79.2 111.6 
+Q 79.2 104.4 86.4 104.4 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #f5f5f1; stroke: #bdbdb2; stroke-width: 0.864; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 86.4 237.6 
+L 453.6 237.6 
+Q 460.8 237.6 460.8 244.8 
+L 460.8 468 
+Q 460.8 475.2 453.6 475.2 
+L 86.4 475.2 
+Q 79.2 475.2 79.2 468 
+L 79.2 244.8 
+Q 79.2 237.6 86.4 237.6 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #f5f5f1; stroke: #bdbdb2; stroke-width: 0.864; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 302.4 87.84 
+L 302.4 121.68 
+" clip-path="url(#p893523d2cb)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 302.4 161.28 
+L 302.4 172.08 
+" clip-path="url(#p893523d2cb)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 302.4 211.68 
+L 302.4 254.88 
+" clip-path="url(#p893523d2cb)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 302.4 307.44 
+L 302.4 317.52 
+" clip-path="url(#p893523d2cb)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 302.4 357.12 
+L 302.4 367.2 
+" clip-path="url(#p893523d2cb)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 302.4 406.8 
+L 302.4 416.88 
+" clip-path="url(#p893523d2cb)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 302.4 456.48 
+L 302.4 496.08 
+" clip-path="url(#p893523d2cb)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 439.2 145.44 
+L 496.8 145.44 
+" clip-path="url(#p893523d2cb)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 439.2 195.84 
+L 496.8 195.84 
+" clip-path="url(#p893523d2cb)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 439.2 285.12 
+L 496.8 285.12 
+" clip-path="url(#p893523d2cb)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 439.2 341.28 
+L 496.8 341.28 
+" clip-path="url(#p893523d2cb)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 496.8 145.44 
+L 496.8 341.28 
+" clip-path="url(#p893523d2cb)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 496.8 244.8 
+L 539.28 244.8 
+" clip-path="url(#p893523d2cb)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 439.2 440.64 
+L 496.08 440.64 
+" clip-path="url(#p893523d2cb)" style="fill: none; stroke: #333333; stroke-width: 1.44; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 302.4 129.6 
+L 298.44 120.24 
+L 306.36 120.24 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 302.4 180 
+L 298.44 170.64 
+L 306.36 170.64 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 302.4 262.8 
+L 298.44 253.44 
+L 306.36 253.44 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 302.4 325.44 
+L 298.44 316.08 
+L 306.36 316.08 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 302.4 375.12 
+L 298.44 365.76 
+L 306.36 365.76 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 302.4 424.8 
+L 298.44 415.44 
+L 306.36 415.44 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 302.4 504 
+L 298.44 494.64 
+L 306.36 494.64 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 547.2 244.8 
+L 537.84 248.76 
+L 537.84 240.84 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 504 440.64 
+L 494.64 444.6 
+L 494.64 436.68 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #333333; stroke: #333333; stroke-width: 0.36; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 169.92 56.16 
+L 434.88 56.16 
+Q 439.2 56.16 439.2 60.48 
+L 439.2 83.52 
+Q 439.2 87.84 434.88 87.84 
+L 169.92 87.84 
+Q 165.6 87.84 165.6 83.52 
+L 165.6 60.48 
+Q 165.6 56.16 169.92 56.16 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #ffffff; stroke: #7a7a7a; stroke-width: 0.864; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 169.92 129.6 
+L 434.88 129.6 
+Q 439.2 129.6 439.2 133.92 
+L 439.2 156.96 
+Q 439.2 161.28 434.88 161.28 
+L 169.92 161.28 
+Q 165.6 161.28 165.6 156.96 
+L 165.6 133.92 
+Q 165.6 129.6 169.92 129.6 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #e2effa; stroke: #2a6fb0; stroke-width: 1.08; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 169.92 180 
+L 434.88 180 
+Q 439.2 180 439.2 184.32 
+L 439.2 207.36 
+Q 439.2 211.68 434.88 211.68 
+L 169.92 211.68 
+Q 165.6 211.68 165.6 207.36 
+L 165.6 184.32 
+Q 165.6 180 169.92 180 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #e2effa; stroke: #2a6fb0; stroke-width: 1.08; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 169.92 262.8 
+L 434.88 262.8 
+Q 439.2 262.8 439.2 267.12 
+L 439.2 303.12 
+Q 439.2 307.44 434.88 307.44 
+L 169.92 307.44 
+Q 165.6 307.44 165.6 303.12 
+L 165.6 267.12 
+Q 165.6 262.8 169.92 262.8 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #efe6f6; stroke: #7b3fa0; stroke-width: 1.08; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 169.92 325.44 
+L 434.88 325.44 
+Q 439.2 325.44 439.2 329.76 
+L 439.2 352.8 
+Q 439.2 357.12 434.88 357.12 
+L 169.92 357.12 
+Q 165.6 357.12 165.6 352.8 
+L 165.6 329.76 
+Q 165.6 325.44 169.92 325.44 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #efe6f6; stroke: #7b3fa0; stroke-width: 1.08; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 169.92 375.12 
+L 434.88 375.12 
+Q 439.2 375.12 439.2 379.44 
+L 439.2 402.48 
+Q 439.2 406.8 434.88 406.8 
+L 169.92 406.8 
+Q 165.6 406.8 165.6 402.48 
+L 165.6 379.44 
+Q 165.6 375.12 169.92 375.12 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #efe6f6; stroke: #7b3fa0; stroke-width: 1.08; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 169.92 424.8 
+L 434.88 424.8 
+Q 439.2 424.8 439.2 429.12 
+L 439.2 452.16 
+Q 439.2 456.48 434.88 456.48 
+L 169.92 456.48 
+Q 165.6 456.48 165.6 452.16 
+L 165.6 429.12 
+Q 165.6 424.8 169.92 424.8 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #efe6f6; stroke: #7b3fa0; stroke-width: 1.08; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 169.92 504 
+L 434.88 504 
+Q 439.2 504 439.2 508.32 
+L 439.2 535.68 
+Q 439.2 540 434.88 540 
+L 169.92 540 
+Q 165.6 540 165.6 535.68 
+L 165.6 508.32 
+Q 165.6 504 169.92 504 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #e4f4e4; stroke: #2e7d32; stroke-width: 1.08; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 551.52 224.64 
+L 758.88 224.64 
+Q 763.2 224.64 763.2 228.96 
+L 763.2 260.64 
+Q 763.2 264.96 758.88 264.96 
+L 551.52 264.96 
+Q 547.2 264.96 547.2 260.64 
+L 547.2 228.96 
+Q 547.2 224.64 551.52 224.64 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #fdecea; stroke: #c62828; stroke-width: 1.08; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 508.32 418.32 
+L 758.88 418.32 
+Q 763.2 418.32 763.2 422.64 
+L 763.2 458.64 
+Q 763.2 462.96 758.88 462.96 
+L 508.32 462.96 
+Q 504 462.96 504 458.64 
+L 504 422.64 
+Q 504 418.32 508.32 418.32 
+z
+" clip-path="url(#p893523d2cb)" style="fill: #fdecea; stroke: #c62828; stroke-width: 1.08; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #1c1c1c; font: 700 13.68px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="14.4" y="21.6" transform="rotate(-0 14.4 21.6)">May the dome open?</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #444444; font: 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="14.4" y="37.44" transform="rotate(-0 14.4 37.44)">Every check must pass before the shutter moves, and the driver confirms the shutter really opened.</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #1c1c1c; font: 700 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="302.4" y="75.6" transform="rotate(-0 302.4 75.6)">Open requested by a rule or a person</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #666666; font: 700 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="90.72" y="120.24" transform="rotate(-0 90.72 120.24)">IN CHIMERA-SUPERVISOR TODAY</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #1c1c1c; font: 700 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="302.4" y="149.04" transform="rotate(-0 302.4 149.04)">Site flag ready or operating?</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #1c1c1c; font: 700 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="302.4" y="199.44" transform="rotate(-0 302.4 199.44)">Dome flag ready or operating?</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #666666; font: 700 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="90.72" y="253.44" transform="rotate(-0 90.72 253.44)">IN THE SWOPE DOME DRIVER, TO WRITE</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #1c1c1c; font: 700 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="302.4" y="277.2" transform="rotate(-0 302.4 277.2)">TCS healthy?</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="302.4" y="288.72" transform="rotate(-0 302.4 288.72)">drives initialized, remote mode, platform down,</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="302.4" y="300.24" transform="rotate(-0 302.4 300.24)">no limit or E-stop bit</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #1c1c1c; font: 700 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="302.4" y="344.88" transform="rotate(-0 302.4 344.88)">Sun below the horizon?</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #1c1c1c; font: 700 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="302.4" y="394.56" transform="rotate(-0 302.4 394.56)">Send SHUTTER OPEN</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #1c1c1c; font: 700 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="302.4" y="444.24" transform="rotate(-0 302.4 444.24)">Open limit read back within 35 s?</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #1c1c1c; font: 700 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="302.4" y="519.84" transform="rotate(-0 302.4 519.84)">Open</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="302.4" y="531.36" transform="rotate(-0 302.4 531.36)">dome flag operating</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #1c1c1c; font: 700 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="655.2" y="242.64" transform="rotate(-0 655.2 242.64)">Refuse</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="655.2" y="254.16" transform="rotate(-0 655.2 254.16)">and report which key holds</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #1c1c1c; font: 700 10.08px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="633.6" y="432.72" transform="rotate(-0 633.6 432.72)">Send SHUTTER CLOSE</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="633.6" y="444.24" transform="rotate(-0 633.6 444.24)">set the dome flag to error,</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="633.6" y="455.76" transform="rotate(-0 633.6 455.76)">call a person</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="309.6" y="174.24" transform="rotate(-0 309.6 174.24)">yes</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="309.6" y="231.84" transform="rotate(-0 309.6 231.84)">yes</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="309.6" y="320.04" transform="rotate(-0 309.6 320.04)">yes</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="309.6" y="369.72" transform="rotate(-0 309.6 369.72)">yes</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="309.6" y="483.84" transform="rotate(-0 309.6 483.84)">yes</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="468" y="140.4" transform="rotate(-0 468 140.4)">no</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="468" y="190.8" transform="rotate(-0 468 190.8)">no</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="468" y="280.08" transform="rotate(-0 468 280.08)">no</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="468" y="336.24" transform="rotate(-0 468 336.24)">no</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #444444; font: 8.64px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="471.6" y="435.6" transform="rotate(-0 471.6 435.6)">no</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #1c1c1c; font: 9.36px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="525.6" y="302.4" transform="rotate(-0 525.6 302.4)">The supervisor knows only its flags.</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #1c1c1c; font: 9.36px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="525.6" y="315.36" transform="rotate(-0 525.6 315.36)">The driver checks the hardware, so</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #1c1c1c; font: 9.36px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="525.6" y="328.32" transform="rotate(-0 525.6 328.32)">a person opening the dome from the</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #1c1c1c; font: 9.36px 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="525.6" y="341.28" transform="rotate(-0 525.6 341.28)">command line gets the same checks.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p893523d2cb">
+   <rect x="0" y="0" width="806.4" height="568.8"/>
+  </clipPath>
+ </defs>
+</svg>

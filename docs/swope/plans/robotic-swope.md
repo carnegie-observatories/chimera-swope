@@ -35,18 +35,7 @@ The thesis groups the objects in layers (its Fig. 2.4, redrawn here).
 - Drivers translate that interface into the vendor's protocol. For Swope the driver speaks the TCS's JSON.
 - Controllers do the astronomy: run a queue, focus, check the pointing, take flats, supervise the night. They use only the standard interfaces, so the same controller runs on any telescope.
 
-```mermaid
-flowchart TB
-    CTRL["Controllers: hardware-agnostic tasks<br/>Supervisor, RobObs, Scheduler, Autofocus, PointVerify, sky flats"]
-    CORE["Core<br/>Manager: publishes every object on the bus"]
-    INST["Instruments: one standard interface per device type<br/>Telescope, Dome, Camera, FilterWheel, Focuser, WeatherStation"]
-    DRV["Drivers: vendor protocols<br/>TCS JSON, OpenTPL, TheSkyX, PWI4, serial lines"]
-    HW["Hardware"]
-    CTRL <-->|"instrument calls and events"| CORE
-    CORE <-->|"interface methods"| INST
-    INST <-->|"vendor protocol"| DRV
-    DRV <-->|"Ethernet, serial, USB"| HW
-```
+![chimera's layers: controllers, core, instruments and drivers above the hardware](images/robotic-swope/layers.svg)
 
 Because controllers see only interfaces, replacing a camera or a whole telescope leaves them untouched, so the supervisor and the queue that run OPD can be reused at Swope.
 
@@ -124,26 +113,7 @@ On top of the drivers ran the controllers described in section 2.7 of the thesis
 
 The T80S configuration files spread chimera over several hosts: one manager for telescope, dome and focuser, one for the camera, one for the weather station, and one for the supervisor with the scheduler, RobObs and the calibration controllers. The supervisor reached every device through proxies.
 
-```mermaid
-flowchart TB
-    WX["Weather stations, in priority order<br/>1. T80S mast: Vaisala and cloud sensor<br/>2. LCOGT station<br/>3. Blanco 4 m station, with seeing"]
-    OP(["People, by Telegram"])
-    subgraph OCS["chimera, on several hosts"]
-        SUP["Supervisor"]
-        ROB["RobObs"]
-        SCH["Scheduler"]
-        CTL["AutoAlign, PointVerify, sky flats, QC"]
-        SUP -->|"start and stop"| ROB
-        ROB -->|"next program"| SCH
-        SCH --> CTL
-    end
-    HW["Hardware, all on Ethernet<br/>ASTELCO telescope, hexapod and cover<br/>ASH dome with slit and flap<br/>T80SCam with filters and shutter<br/>Dome fans, M1 fan, lamps"]
-    WX --> SUP
-    SUP <--> OP
-    SUP -->|"open, close, park, fans"| HW
-    SCH -->|"point and expose"| HW
-    CTL --> HW
-```
+![chimera at T80S: three weather stations feed the Supervisor, which starts RobObs and opens, closes and parks the hardware](images/robotic-swope/t80s.svg)
 
 ### How a T80S night ran
 
@@ -180,26 +150,7 @@ The OPD 40 cm is the most recent chimera installation and the closest model for 
 
 Everything runs in one chimera process on one Linux computer, started by systemd with `Restart=on-failure`. The start script waits up to ten minutes for TheSkyX and PWI4, which run inside a desktop session, before it launches chimera.
 
-```mermaid
-flowchart TB
-    WX["Weather<br/>Station 0: OPD station. Humidity, wind, temperature<br/>Station 1: AAG Cloud Watcher. Transparency and rain"]
-    OP(["People, by Telegram"])
-    subgraph HOST["One chimera process under systemd"]
-        SUP["Supervisor, 14 checklist files"]
-        ROB["RobObs, 10 projects"]
-        SCH["Scheduler"]
-        CTL["Autofocus, AutoSkyFlat, image transfer"]
-        SUP -->|"start and stop"| ROB
-        ROB -->|"next program"| SCH
-        SCH --> CTL
-    end
-    HW["Hardware<br/>Paramount ME via TheSkyX<br/>Focuser, rotator and M1 fan via PWI4<br/>QHY600 and FLI filter wheel<br/>Dome on a serial line"]
-    WX --> SUP
-    SUP <--> OP
-    SUP -->|"open, close, park"| HW
-    SCH -->|"point and expose"| HW
-    CTL --> HW
-```
+![chimera at OPD: one process holds the Supervisor, RobObs, the Scheduler and the controllers, beside the vendor programs](images/robotic-swope/opd.svg)
 
 ### An OPD night
 
@@ -284,21 +235,7 @@ Conditions in an item are joined by AND and evaluated in order. An OR is written
 
 The Supervisor keeps one flag for each of `site`, `dome`, `telescope`, `camera`, `scheduler` and `robobs`. The flags live in a small SQLite file and survive a restart, except those of the scheduler and RobObs, which reset to `ready` when chimera starts.
 
-```mermaid
-stateDiagram-v2
-    [*] --> unset
-    unset --> ready: first set
-    ready --> operating: slew or program begins
-    operating --> ready: tracking stops or program ends
-    ready --> close: park, end of night
-    operating --> close: stop_all
-    close --> ready: unpark, or a rule sets ready
-    ready --> lock: locked with a key
-    close --> lock: locked with a key
-    lock --> close: last key released
-    operating --> error: program ends in ERROR
-    error --> ready: cleared by a person or a recovery item
-```
+![The Supervisor's flag states and what moves an object between them](images/robotic-swope/flags.svg)
 
 A lock always carries a key, and the key names the reason: `wind`, `humidity`, `rain`, `sunup`, `operator`. Several keys can hold the same object at once. Releasing the wind key while the humidity key is still held changes nothing. The object leaves `lock` only when the last key is gone. It then goes to `close`, and a rule or a person has to set it to `ready`. A rule that tries to set a locked object to `ready` is refused.
 
@@ -349,40 +286,7 @@ The RobObs README still says the package needs on-sky validation before producti
 
 ### How a night is shared
 
-```mermaid
-sequenceDiagram
-    autonumber
-    participant W as Weather stations
-    participant S as Supervisor
-    participant R as RobObs
-    participant Q as Scheduler
-    participant T as Telescope, dome and camera
-    participant P as Person on call
-    Note over S: every cycle, read time, weather and flags
-    S->>T: after sunset, unpark, open slit, dome track
-    S->>R: start
-    S->>P: dome open, with a photo
-    loop until the Supervisor stops the night
-        R->>R: pick the best program for now
-        R->>Q: add program and wake
-        Q->>T: point, focus, expose
-        T-->>Q: frames
-        Q-->>R: program ended OK, ERROR or ABORTED
-    end
-    W-->>S: wind above the limit
-    S->>T: close slit
-    S->>R: stop_all
-    S->>S: lock dome with key wind
-    S->>P: closed on wind
-    W-->>S: wind below the limit for 30 min
-    S->>S: release key wind
-    S->>T: open slit again
-    S->>R: start
-    Note over S: morning twilight
-    S->>R: stop_all
-    S->>T: close slit, park
-    S->>S: lock dome with key sunup
-```
+![A night shared between the Supervisor, RobObs and the Scheduler, with a wind closure and the reopening after the hold time](images/robotic-swope/night.svg)
 
 | Decision | Supervisor | RobObs | Scheduler | Person |
 | --- | --- | --- | --- | --- |
@@ -396,37 +300,7 @@ sequenceDiagram
 
 ## Swope today
 
-```mermaid
-flowchart TB
-    OBS(["Observer"])
-    subgraph CR["Control room"]
-        TPS["TPS on Windows: telescope GUI"]
-        APP["Swope CCD app on a Mac: camera, filters, focus, telescope window"]
-    end
-    TCS["Swope-TCS on a Raspberry Pi. JSON over TCP port 50000"]
-    subgraph TEL["Telescope and dome"]
-        DRV["RA and Dec drives on CAN bus"]
-        PLC["Dome PLC: rotation, shutter, windscreen, lights, platform sensor"]
-        FOC["Focus and tube fans"]
-        GDR["Guider"]
-    end
-    CCD["CCD server and dewar"]
-    ENV["env-api: site weather and seeing"]
-    HAND["By hand: key switch, Console Power, mirror cover, platform, flat lamp, E-stops"]
-    OBS --> TPS
-    OBS --> APP
-    OBS --> HAND
-    TPS --> TCS
-    APP --> TCS
-    APP --> CCD
-    TCS --> DRV
-    TCS --> PLC
-    TCS --> FOC
-    TCS <--> GDR
-    ENV -->|"refraction only"| TCS
-    ENV -->|"advisory display"| APP
-    HAND --> TEL
-```
+![Swope today: an observer drives TPS and the Swope CCD app, both talking to the TCS, and does the rest by hand](images/robotic-swope/swope-today.svg)
 
 ### The observer's night
 
@@ -500,42 +374,7 @@ The repository also has a TCS simulator in Docker, but it starts powered off and
 
 ## Proposed system
 
-```mermaid
-flowchart TB
-    subgraph MAC["Swope instrument Mac"]
-        subgraph CH["chimera, started by launchd"]
-            SUP["Supervisor"]
-            ROB["RobObs"]
-            SCH["Scheduler"]
-            CTL["Autofocus, PointVerify, sky flats"]
-            INS["Swope instruments: telescope, dome, focuser, camera, fans"]
-            WS["Weather stations 0, 1 and 2"]
-        end
-        APP["Swope CCD app, TCP 51911"]
-    end
-    TCS["Swope-TCS, TCP 50000"]
-    ENV["env-api: swope, dupont and magellan stations"]
-    WD["Watchdog on another host. It can only stop and close"]
-    P(["Person on call"])
-    HWD["Drives, dome PLC, focus"]
-    CCD["CCD server"]
-    ENV --> WS
-    WS --> SUP
-    SUP -->|"start and stop"| ROB
-    ROB -->|"next program"| SCH
-    SCH --> INS
-    SUP -->|"open, close, park"| INS
-    CTL --> INS
-    INS --> TCS
-    TCS --> HWD
-    INS --> APP
-    APP --> CCD
-    SUP <--> P
-    ENV --> WD
-    SUP -. "heartbeat" .-> WD
-    WD -->|"stop and close shutter"| TCS
-    WD --> P
-```
+![The proposed system: chimera on the instrument Mac drives the TCS and the Swope app, and a watchdog on another host can close the dome](images/robotic-swope/proposed.svg)
 
 The design choices behind the diagram:
 
@@ -583,22 +422,7 @@ controllers:
 
 Six layers protect the telescope. Each one assumes the layer above it can fail.
 
-```mermaid
-flowchart TB
-    L6["6. People: E-stop buttons, key switch, operator lock by phone"]
-    L5["5. RobObs: night only, airmass at start and end of a block, block ends before dawn"]
-    L4["4. Supervisor: flags and lock keys, weather, time of day, stale data"]
-    L3["3. chimera-swope drivers: altitude limit, timeouts, read-back after every command"]
-    L2["2. TCS: altitude 15 degrees, hour angle -6 h to +7 h, platform down, drives initialized"]
-    L1["1. Hardware: limit switches, E-stop chain, 24 V key, PLC Local mode, shutter timeout"]
-    WD["Watchdog: stops and closes when layer 4 goes silent or the weather is bad"]
-    L6 --> L5
-    L5 --> L4
-    L4 --> L3
-    L3 --> L2
-    L2 --> L1
-    WD -.-> L2
-```
+![The six interlock layers, from the hardware up to the people, and the watchdog that goes straight to the TCS](images/robotic-swope/interlocks.svg)
 
 Layers 1 and 2 exist and are not changed by this plan. Layers 4 and 5 exist in chimera and need Swope rules. Layer 3 and the watchdog are the new work.
 
@@ -637,21 +461,7 @@ The `tcs` and `local` keys need a new condition in chimera-supervisor that reads
 
 ### May the dome open?
 
-```mermaid
-flowchart TD
-    A(["Open requested by a rule or a person"]) --> B{"Site flag ready or operating?"}
-    B -- no --> X(["Refuse, and report which key holds"])
-    B -- yes --> C{"Dome flag ready or operating?"}
-    C -- no --> X
-    C -- yes --> D{"TCS healthy: drives initialized, remote mode, platform down, no limit or E-stop bit?"}
-    D -- no --> X
-    D -- yes --> E{"Sun below the horizon?"}
-    E -- no --> X
-    E -- yes --> F["Send SHUTTER OPEN"]
-    F --> G{"Open limit read back within 35 s?"}
-    G -- yes --> H(["Open. Dome flag operating"])
-    G -- no --> I["Send SHUTTER CLOSE, set the dome flag to error, call a person"]
-```
+![The checks before the dome opens: two in chimera-supervisor today, the rest in the Swope dome driver](images/robotic-swope/may-open.svg)
 
 The first two checks exist in the supervisor. The others belong in `SwopeDome.open_slit()`, so that they also apply when a person opens the dome from the command line.
 
@@ -661,18 +471,7 @@ The first two checks exist in the supervisor. The others belong in `SwopeDome.op
 
 The supervisor is given an ordered list of weather stations. When a condition needs a quantity, it asks the stations in order and takes the first one that has fresh data and returns a number. Fresh means younger than `max_weather_age` (10 minutes by default), judged by the reading's own timestamp against the site clock. A station that returns NaN is saying "I do not measure this", and the next one is asked. This is how OPD takes humidity from one station and transparency from another.
 
-```mermaid
-flowchart TD
-    Q(["A condition needs a quantity, for example wind speed"]) --> S0{"Station 0 fresh, with a number?"}
-    S0 -- yes --> V0["Use station 0"]
-    S0 -- no --> S1{"Station 1 fresh, with a number?"}
-    S1 -- yes --> V1["Use station 1"]
-    S1 -- no --> S2{"Station 2 fresh, with a number?"}
-    S2 -- yes --> V2["Use station 2"]
-    S2 -- no --> N["No fresh value anywhere"]
-    N --> T1["A plain threshold passes, so a close rule fires"]
-    N --> T2["A threshold with for: fails, so nothing reopens"]
-```
+![How the Supervisor picks a weather reading from stations 0, 1 and 2, and what happens when none is fresh](images/robotic-swope/weather.svg)
 
 With no fresh value from any station the supervisor assumes the worst in both directions. A plain threshold such as `wind_speed above: 16` counts as true, so close rules fire. A threshold with a hold time, such as `wind_speed below: 13 for: 1h`, counts as false, so nothing reopens on old data. The `rain` condition follows the same rule: with no answer, `raining` is true and `dry` is false. Hold timers are stored on disk, restart on every bad sample and survive a chimera restart.
 
@@ -1044,3 +843,4 @@ For the science users:
 - This repository: [`chimera_swope/instruments/`](../../../chimera_swope/instruments/), [`etc/chimera_ccd.config`](../../../etc/chimera_ccd.config), [`deploy/launchd/`](../../../deploy/launchd/), [`simulator/swope/`](../../../simulator/swope/).
 - LCO archive: "Weather Restrictions" (MATOP, version 6, 2015-10-25); STI-973, automatic M1 cover; Swope night report of 2021-02-16.
 - Development session history from July to November 2026, searched by keyword.
+- Figures: the ten diagrams are drawn with matplotlib by [images/robotic-swope/mkdiagrams.py](images/robotic-swope/mkdiagrams.py) (`python3 mkdiagrams.py .` in its folder).
